@@ -3,6 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
+- **IO Tower: a brand theme pack made for one team.** Light, dark and neon looks in a business's own colors and fonts, easy-to-read text on every look, buttons that keep their colors. Light and Dark screenshot side by side, sample data only.
 - **IO Tower: Prompt Library.** Every great prompt on one shelf in Odoo: reads as a page, copies in one tap, Send drops it on an agent, a chat or a card; the team's skills and playbooks are mirrored onto the shelf nightly. Two shelves (what the team runs, what it keeps on hand), how often, seasonal. Light screenshots of the shelf and a prompt page, sample data only. Its own private repository.
 - **IO Tower: theme packs.** The everyday looks come built in; every other look is a pack you add on purpose.
 - **New looks on the IO Tower page:** brand looks for a partner team, a starfield show theme and a heads-up display show theme, with a screenshot from sample data.

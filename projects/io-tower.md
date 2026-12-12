@@ -156,8 +156,12 @@ answers right there in the thread. No new app to learn: the team lives where you
   reactor ring.
 - **Theme packs:** IO Tower comes with the everyday looks (light, dark, true black, follow your device). Every other
   look is a pack you add on purpose, so a team only carries the looks it wants and a page stays light. Take a pack
-  away and anyone using it simply goes back to light or dark. Next: packs made for one team, and packs people make
-  and share themselves.
+  away and anyone using it simply goes back to light or dark. Next: packs people make and share themselves.
+- **A brand pack made for one team:** a small business's own colors and fonts in three looks, a light one, a dark
+  one and a neon night scene. Text is checked for easy reading on every look, and buttons keep their own colors so
+  they never fade into the page.
+
+  ![A sample project board in a team's brand pack, light and dark](../assets/io-tower/theme-techease-side-by-side.png)
 
   ![A sample project board on the starfield show theme](../assets/io-tower/theme-starfield.png)
 
