@@ -140,7 +140,7 @@ answers right there in the thread. No new app to learn: the team lives where you
 - Morning briefs, social posting, sign-in checks, housekeeping and more, on schedule. Create, edit, pause, re-time
   or run any of them now, from Odoo.
 - **See every routine as a map, change any step in plain English, and watch a run light up as it happens:** that is
-  **Routines**, part of [The Studio](https://github.com/RobertAtParallax/the-studio), the sister suite.
+  **Routines**, part of [The Studio](https://github.com/RobertFromTechEase/the-studio), the sister suite.
 - When something fails you get one clear alert, not silence.
 
 **▌ The Control Room**
@@ -264,7 +264,7 @@ Site Watch grew into Net Watch: the same board of websites, plus the servers the
   improvements.
 
 **▌ Video, on the phone**
-- Record with **Teleprompter** and edit with **Video Studio**, both in [The Studio](https://github.com/RobertAtParallax/the-studio).
+- Record with **Teleprompter** and edit with **Video Studio**, both in [The Studio](https://github.com/RobertFromTechEase/the-studio).
   The team writes the scripts and makes the first cut.
 
 **▌ Guard rails**
