@@ -209,7 +209,10 @@ Site Watch grew into Net Watch: the same board of websites, plus the servers the
   light on every one, and says which can be reached from the internet, only from the team's private network, only at
   home, or only on that machine. Machines someone else looks after are watch only: the team checks they answer and
   never signs in to them. It refreshes itself every 15 minutes. Websites keep their own Sites tab.
-- **⭐ Your own home tab:** each person picks which tab Net Watch opens on, so it opens on what they look at most.
+- **🏠 Your own home tab:** each person picks which tab Net Watch opens on, so it opens on what they look at most.
+- **An icon on every tab:** 🌐 Sites, ⚙️ Services, 🔎 Findings and the rest each carry their own picture, so the eye finds the right tab at a glance.
+
+![Every Net Watch tab with its own icon](../assets/net-watch/tab-icons-light.png)
 
 ![Services: one tile per machine, a light on every service](../assets/net-watch/sites-services-light.png)
 
