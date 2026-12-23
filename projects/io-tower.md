@@ -210,6 +210,8 @@ Site Watch grew into Net Watch: the same board of websites, plus the servers the
   home, or only on that machine. Machines someone else looks after are watch only: the team checks they answer and
   never signs in to them. It refreshes itself every 15 minutes.
 
+![Sites and Services: one tile per machine, a light on every site and service](../assets/net-watch/sites-services-light.png)
+
 ![Sites as tile cards, with findings and a week of uptime](../assets/net-watch/sites-light.png)
 
 - **Every site is a tile card:** up, slow or down, which server it lives on, how many problems touch it (red, yellow

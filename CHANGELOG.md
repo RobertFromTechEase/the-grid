@@ -3,7 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
-- **IO Tower: Net Watch, Sites and Services.** A new home screen: one tile per machine in the lab (your own, a partner's, client servers), each listing its websites and private services with a light on every one. Partner machines are watch only, never signed in to. Screenshot from sample data to follow.
+- **IO Tower: Net Watch, Sites and Services.** A new home screen: one tile per machine in the lab (your own, a partner's, client servers), each listing its websites and private services with a light on every one. Partner machines are watch only, never signed in to. Light screenshot, sample data only.
 - **IO Tower: a brand theme pack made for one team.** Light, dark and neon looks in a business's own colors and fonts, easy-to-read text on every look, buttons that keep their colors. Light and Dark screenshot side by side, sample data only.
 - **IO Tower: Prompt Library.** Every great prompt on one shelf in Odoo: reads as a page, copies in one tap, Send drops it on an agent, a chat or a card; the team's skills and playbooks are mirrored onto the shelf nightly. Two shelves (what the team runs, what it keeps on hand), how often, seasonal. Light screenshots of the shelf and a prompt page, sample data only. Its own private repository.
 - **IO Tower: theme packs.** The everyday looks come built in; every other look is a pack you add on purpose.
