@@ -210,7 +210,7 @@ Site Watch grew into Net Watch: the same board of websites, plus the servers the
   home, or only on that machine. Machines someone else looks after are watch only: the team checks they answer and
   never signs in to them. It refreshes itself every 15 minutes. Websites keep their own Sites tab.
 - **🏠 Your own home tab:** each person picks which tab Net Watch opens on, so it opens on what they look at most.
-- **An icon on every tab:** 🌐 Sites, ⚙️ Services, 🔎 Findings and the rest each carry their own picture, so the eye finds the right tab at a glance.
+- **An icon on every tab:** 🌐 Sites, ⚙️ Services, 🔎 Findings and the rest each carry their own picture, so the eye finds the right tab at a glance. It is now a rule of the whole suite: every row of tabs in Odoo, from a card's 📝 Description, ⏱️ Timesheets and 🧩 Sub-tasks to an app's ✅ Tasks, 📊 Reporting and ⚙️ Configuration row, gets its icon by itself from one map in IO Tower, so a new app or screen looks the same on day one.
 
 ![Every Net Watch tab with its own icon](../assets/net-watch/tab-icons-light.png)
 
