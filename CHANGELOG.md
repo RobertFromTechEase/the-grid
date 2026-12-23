@@ -4,7 +4,7 @@ Newest first. Plain English.
 
 ## Unreleased
 
-- I/O Tower page: the locked log that nobody can rewrite.
+- I/O Tower page: the locked log that nobody can rewrite, witnesses on three towers, screenshot.
 - **IO Tower: an icon on every tab, suite wide.** Every row of tabs in Odoo (form pages and app menu rows) now carries a picture in front of each name, from one map in IO Tower; the Net Watch icons became the rule for the whole suite.
 - **IO Tower: Net Watch, Sites and Services as tabs, plus your own home tab.** A Services tab with one tile per machine in the lab (your own, a partner's, client servers), each listing its services with a light on every one; websites keep their own Sites tab. Each person picks which tab Net Watch opens on. Partner machines are watch only, never signed in to. Light screenshot, sample data only.
 - **IO Tower: a brand theme pack made for one team.** Light, dark and neon looks in a business's own colors and fonts, easy-to-read text on every look, buttons that keep their colors. Light and Dark screenshot side by side, sample data only.

@@ -79,7 +79,10 @@ answers right there in the thread. No new app to learn: the team lives where you
 
 - **🔒 A locked log nobody can rewrite.** Important team events land in a log that can only grow: no one can edit or
   delete a line, not even an administrator. Each line is sealed to the one before it, like a small blockchain, and one
-  button proves nothing was changed.
+  button proves nothing was changed. Every night each team's tower keeps a copy of the other teams' newest fingerprint,
+  so a rewritten line is caught and named even by someone who had the database itself.
+
+![The 🔒 Locked Log tab: sealed lines, witness lines, Check the chain](../assets/io-tower/locked-log-light.png)
 
 - **A morning digest in every chat that has something due:** overdue, today and the next three days, led by the one
   thing that matters most. A quiet chat gets nothing, so no empty notifications.
