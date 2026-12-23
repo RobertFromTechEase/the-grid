@@ -55,6 +55,7 @@ from any browser and take over in one click.
 **▌ The right browser for the job**
 - **The main browser** for real, signed-in work.
 - **Extra browsers on demand** for other identities, such as a client's own accounts.
+- **A private browser for every teammate.** Each person you add gets a browser of their own: their accounts only, never yours, and yours never theirs.
 - **Fast, lightweight sessions** with no sign-ins for public research, screenshots and PDFs.
 - **Throwaway browsers:** spin up, use, gone.
 
