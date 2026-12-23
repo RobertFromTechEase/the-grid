@@ -77,6 +77,10 @@ answers right there in the thread. No new app to learn: the team lives where you
 
 ![Runs and Usage: every job the team ran, how long it took and what it used](../assets/io-tower/runs-light.png)
 
+- **🔒 A locked log nobody can rewrite.** Important team events land in a log that can only grow: no one can edit or
+  delete a line, not even an administrator. Each line is sealed to the one before it, like a small blockchain, and one
+  button proves nothing was changed.
+
 - **A morning digest in every chat that has something due:** overdue, today and the next three days, led by the one
   thing that matters most. A quiet chat gets nothing, so no empty notifications.
 
