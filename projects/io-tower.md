@@ -204,13 +204,14 @@ answers right there in the thread. No new app to learn: the team lives where you
 
 Site Watch grew into Net Watch: the same board of websites, plus the servers they run on and the programs inside them.
 
-- **🗺️ Sites and Services, the home screen:** one tile per machine in the lab, grouped as your own, a partner's, and
-  client servers. Each tile lists the public websites and the private services that machine runs, with a green or red
+- **🗺️ Services:** one tile per machine in the lab, grouped as your own, a partner's, and
+  client servers. Each tile lists the services that machine runs, with a green or red
   light on every one, and says which can be reached from the internet, only from the team's private network, only at
   home, or only on that machine. Machines someone else looks after are watch only: the team checks they answer and
-  never signs in to them. It refreshes itself every 15 minutes.
+  never signs in to them. It refreshes itself every 15 minutes. Websites keep their own Sites tab.
+- **⭐ Your own home tab:** each person picks which tab Net Watch opens on, so it opens on what they look at most.
 
-![Sites and Services: one tile per machine, a light on every site and service](../assets/net-watch/sites-services-light.png)
+![Services: one tile per machine, a light on every service](../assets/net-watch/sites-services-light.png)
 
 ![Sites as tile cards, with findings and a week of uptime](../assets/net-watch/sites-light.png)
 
