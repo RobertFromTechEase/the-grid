@@ -4,6 +4,7 @@ Newest first. Plain English.
 
 ## Unreleased
 
+- **New program: Workbench, the workshop.** A full code editor inside Odoo tied to each project's card: a project list with import, run in any language with a preview pane, saves and commits on the card by themselves, live who-is-working signals, parallel agent lanes that merge back, ESP32 firmware builds with flashing from your own browser, export, releases and a git host of choice. Its own page and screenshots (editor Light and Dark, the Flash page), sample project only.
 - I/O Tower page: the locked log that nobody can rewrite, witnesses on three towers, screenshot.
 - **IO Tower: an icon on every tab, suite wide.** Every row of tabs in Odoo (form pages and app menu rows) now carries a picture in front of each name, from one map in IO Tower; the Net Watch icons became the rule for the whole suite.
 - **IO Tower: Net Watch, Sites and Services as tabs, plus your own home tab.** A Services tab with one tile per machine in the lab (your own, a partner's, client servers), each listing its services with a light on every one; websites keep their own Sites tab. Each person picks which tab Net Watch opens on. Partner machines are watch only, never signed in to. Light screenshot, sample data only.

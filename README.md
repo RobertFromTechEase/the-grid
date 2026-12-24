@@ -53,6 +53,7 @@ New programs join the Grid only if they keep that promise.
 | **[DataDisk](projects/datadisk.md)** | the files | v0.5.0 | A file explorer for your server: manage, read, edit and convert every file (Word, Excel and PowerPoint too), open it like a drive, and ask the team about it. In Odoo, every file a card mentions is a chip that opens right on the card. |
 | **[Uplink](projects/uplink.md)** | the hands on your phone | v0.8.0 | An assistant on the side button for every team in your life, that can also use the phone for you, with your Yes for anything that matters. |
 | **[Knowledge Graph](projects/knowledge-graph.md)** | the map | v0.1.0 | Every file in your share as one map: look at it flat, circle it in 3D, or fly through it in first person. |
+| **[Workbench](projects/workbench.md)** | the workshop | v0.1.0 | A full code editor inside Odoo, tied to each project's card: open any project, change it, run it in any language, flash a board from your browser, and the card keeps up by itself. |
 | **Bit** | a classifier | coming soon | |
 
 > **Sister suite: [The Studio](https://github.com/RobertFromTechEase/the-studio).** Teleprompter, Video Studio and
@@ -105,6 +106,14 @@ and checks each step before the next. The edge of the screen glows while it work
 text, send, post, pay or delete waits for your Yes on the phone. One app reaches every team in your life: it works out
 who each request is for, asks when it is not sure, and keeps each team's words with that team. Its own app, better
 with the IO Tower, and on its way to working on its own.
+
+### ▌ Workbench: the workshop
+The *how it gets built*. Workbench puts a full code editor inside Odoo, the one most developers already know, tied to
+the card each project is run from. Open any project from a list, change it, run it in any language and see the
+result beside the code. Every save and commit shows on the card by itself, and the bar above the editor says who is
+working and whose move it is, like the cards and the calendar do. Agents build in parallel lanes and merge back with
+one visible step. Plug an ESP32 board into your own computer and flash it from the browser. Export a clean zip, make a
+release, push to the git host of your choice. [Its page](projects/workbench.md).
 
 ### ▌ Bit: coming soon
 A classifier. Named for Bit, the little program in *Tron* that can only answer yes or no.
@@ -206,6 +215,7 @@ USER ── browse ▶ │       DATADISK       │ ── open · edit · conve
 | DataDisk | `RobertFromTechEase/datadisk` | private |
 | Uplink | `RobertFromTechEase/uplink` | private |
 | Knowledge Graph | `RobertFromTechEase/knowledge-graph` | private |
+| Workbench | `RobertFromTechEase/workbench` | private |
 | Prompt Library | `RobertFromTechEase/prompt-library` | private |
 
 `projects/` holds a showcase page for each program, so the whole Grid can be read in one place. The programs
@@ -214,7 +224,7 @@ themselves, their code and their docs are private.
 ---
 
 <sub>Built by Robert Richardson and his AI team at TechEase, Tyler, Texas. The PAF © Parallax Business Solutions.
-IO Tower, Quorra, DataDisk, Uplink and Knowledge Graph © TechEase USA LLC. These programs run on Anthropic's Claude and are not affiliated with,
+IO Tower, Quorra, DataDisk, Uplink, Knowledge Graph and Workbench © TechEase USA LLC. These programs run on Anthropic's Claude and are not affiliated with,
 endorsed by, or sponsored by Anthropic. The *Tron* names are a fan's tribute, with no affiliation with Disney.</sub>
 
 ```
