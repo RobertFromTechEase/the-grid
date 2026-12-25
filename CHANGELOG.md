@@ -3,6 +3,7 @@
 Newest first. Plain English.
 
 ## Unreleased
+- Workbench page (2026-12-25): a "Talk to the team beside your code" block (who and which model, outside models stay outside) with one new screenshot, assets/workbench/editor-team-panel.png.
 
 - **New program: Workbench, the workshop.** A full code editor inside Odoo tied to each project's card: a project list with import, run in any language with a preview pane, saves and commits on the card by themselves, live who-is-working signals, parallel agent lanes that merge back, ESP32 firmware builds with flashing from your own browser, export, releases and a git host of choice. Its own page and screenshots (editor Light and Dark, the Flash page), sample project only.
 - I/O Tower page: the locked log that nobody can rewrite, witnesses on three towers, screenshot.

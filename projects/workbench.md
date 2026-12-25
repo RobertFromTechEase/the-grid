@@ -52,7 +52,17 @@ whose move it is and what is next, the same signals the cards and the calendar u
 
 **▌ The card keeps up by itself**
 - **Every save and every commit shows on the card:** what changed, when, by whom, with a link to the change.
-- **Ask the team** from the editor: a question typed there lands on the card as yours, and the team answers there.
+- **Ask the team** from the editor: a question typed there lands on the card as yours, with the file and the lines you
+  had highlighted, and the team answers there.
+
+**▌ Talk to the team beside your code**
+- **The 💬 Team panel** sits next to the editor and shows the project's card, live. Pick **who** you are talking to
+  (the whole team or one specialist) and **which model** answers, type, and tap Send. Your words land on the card as
+  yours; the answer shows up in the panel.
+- **Outside models stay outside.** A free or local model answers one question at a time, labelled as an outside
+  answer to check, never as a team member.
+
+![The editor with the Team panel beside it: the card's notes, who and which model, and a Send button, all next to the code](../assets/workbench/editor-team-panel.png)
 - **Live signals:** 🤖 Agent working, 👉 Waiting on you, ⏳ Waiting on someone else, and what is next with its date,
   in the editor bar, on the project and on the card's own 💻 line. The card shows a Workbench button when it has code.
 
